@@ -44,4 +44,4 @@ retried until this service confirms it, and the rows are overwritten in the data
 
 ## Source
 
-This service is open source (AGPL-3.0): <https://github.com/lukislp/studylife-webhooks>.
+This service is open source (AGPL-3.0): <https://github.com/lukislp/studyatrium-webhooks>.
