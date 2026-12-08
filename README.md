@@ -2,9 +2,9 @@
 
 (formerly StudyLife)
 
-[![CI](https://github.com/lukislp/studylife-webhooks/actions/workflows/ci.yml/badge.svg)](https://github.com/lukislp/studylife-webhooks/actions/workflows/ci.yml) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/lukislp/studylife-webhooks/badge)](https://scorecard.dev/viewer/?uri=github.com/lukislp/studylife-webhooks) [![CodeQL](https://github.com/lukislp/studylife-webhooks/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/lukislp/studylife-webhooks/security/code-scanning)
-[![Release](https://img.shields.io/github/v/release/lukislp/studylife-webhooks)](https://github.com/lukislp/studylife-webhooks/releases)
-[![License: AGPL-3.0](https://img.shields.io/github/license/lukislp/studylife-webhooks)](LICENSE)
+[![CI](https://github.com/lukislp/studyatrium-webhooks/actions/workflows/ci.yml/badge.svg)](https://github.com/lukislp/studyatrium-webhooks/actions/workflows/ci.yml) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/lukislp/studyatrium-webhooks/badge)](https://scorecard.dev/viewer/?uri=github.com/lukislp/studyatrium-webhooks) [![CodeQL](https://github.com/lukislp/studyatrium-webhooks/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/lukislp/studyatrium-webhooks/security/code-scanning)
+[![Release](https://img.shields.io/github/v/release/lukislp/studyatrium-webhooks)](https://github.com/lukislp/studyatrium-webhooks/releases)
+[![License: AGPL-3.0](https://img.shields.io/github/license/lukislp/studyatrium-webhooks)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB)](https://www.python.org/)
 
 A small microservice extending [StudyAtrium](https://github.com/lukislp/studylife) with outbound
