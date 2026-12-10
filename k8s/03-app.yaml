@@ -60,7 +60,7 @@ spec:
         seccompProfile: {type: RuntimeDefault}
       containers:
         - name: studylife-webhooks
-          image: ghcr.io/lukislp/studylife-webhooks:1.7.9 # set by the deploy-bump job (CI) on every release
+          image: ghcr.io/lukislp/studylife-webhooks:1.7.10 # set by the deploy-bump job (CI) on every release
           securityContext:
             allowPrivilegeEscalation: false
             capabilities: {drop: ["ALL"]}
